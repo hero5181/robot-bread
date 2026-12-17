@@ -37,4 +37,4 @@ if (size > 1024 * 1024) throw new Error('entry.png: over 1 MiB');
 
 mkdirSync(outDir, { recursive: true });
 copyFileSync(source, join(outDir, 'entry.png'));
-console.log(`entry.png 1024x1024, ${size} bytes -> ${outDir}`);
+console.log(`proud robot, lopsided loaf: entry.png 1024x1024, ${size} bytes -> ${outDir}`);
